@@ -174,6 +174,13 @@ set(SBLIB_PERIPHERIE_SRC
         inc/sblib/i2c/SHT1x.h
         inc/sblib/i2c/SHT2x.h
         inc/sblib/i2c/SHT4x.h
+        inc/sblib/i2c/tof/VL53L1_i2c.h
+        inc/sblib/i2c/tof/VL53L1X_api.h
+        inc/sblib/i2c/tof/VL53L1X_calibration.h
+        inc/sblib/i2c/tof/VL53L4CD_api.h
+        inc/sblib/i2c/tof/VL53L4CD_calibration.h
+        inc/sblib/i2c/tof/VL53L4CD_i2c.h
+        inc/sblib/i2c/tof/VL53Lx_i2c.h
         inc/sblib/lcd/font.h
         inc/sblib/lcd/font_5x7.h
         inc/sblib/lcd/graphical.h
@@ -192,6 +199,13 @@ set(SBLIB_PERIPHERIE_SRC
         src/i2c/SHT1x.cpp
         src/i2c/SHT2x.cpp
         src/i2c/SHT4x.cpp
+        src/i2c/tof/VL53L1_i2c.cpp
+        src/i2c/tof/VL53L1X_api.cpp
+        src/i2c/tof/VL53L1X_calibration.cpp
+        src/i2c/tof/VL53L4CD_api.cpp
+        src/i2c/tof/VL53L4CD_calibration.cpp
+        src/i2c/tof/VL53L4CD_i2c.cpp
+        src/i2c/tof/VL53Lx_i2c.cpp
         src/lcd/font.cpp
         src/lcd/font_5x7.cpp
         src/lcd/graphical.cpp
@@ -199,20 +213,6 @@ set(SBLIB_PERIPHERIE_SRC
         src/lcd/graphical_sed1520.cpp
         src/sensors/dht.cpp
         src/sensors/ds18x20.cpp
-#        inc/sblib/i2c/tof/VL53L1_i2c.h
-#        inc/sblib/i2c/tof/VL53L1X_api.h
-#        inc/sblib/i2c/tof/VL53L1X_calibration.h
-#        inc/sblib/i2c/tof/VL53L4CD_api.h
-#        inc/sblib/i2c/tof/VL53L4CD_calibration.h
-#        inc/sblib/i2c/tof/VL53L4CD_i2c.h
-#        inc/sblib/i2c/tof/VL53Lx_i2c.h
-#        src/i2c/tof/VL53L1_i2c.cpp
-#        src/i2c/tof/VL53L1X_api.cpp
-#        src/i2c/tof/VL53L1X_calibration.cpp
-#        src/i2c/tof/VL53L4CD_api.cpp
-#        src/i2c/tof/VL53L4CD_calibration.cpp
-#        src/i2c/tof/VL53L4CD_i2c.cpp
-#        src/i2c/tof/VL53Lx_i2c.cpp
 )
 
 set(SBLIB_SRC
